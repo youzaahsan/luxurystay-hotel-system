@@ -1,0 +1,6 @@
+{
+  "name": "LuxuryStay Hospitality",
+  "description": "Complete MERN Stack Hotel Management System with 3D Cinematic Splash, RBAC, Real Room Availability, Reservations, Billing, Housekeeping, Maintenance, Analytics & Reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
